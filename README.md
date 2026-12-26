@@ -4,13 +4,19 @@ Applications that split a table across several databases end up routing each que
 
 ## Installation
 
-Add the dependency to your project:
+The artifact is not on Maven Central yet. Build it from the source (Java 21, Maven 3.9):
+
+```bash
+git clone https://github.com/Trysac/u926-jdbc-shard-router
+cd u926-jdbc-shard-router
+mvn install -DskipTests
+```
 
 ```xml
 <dependency>
   <groupId>io.github.trysac</groupId>
   <artifactId>jdbc-shard-router</artifactId>
-  <version>1.0.0</version>
+  <version>0.1.0</version>
 </dependency>
 ```
 
