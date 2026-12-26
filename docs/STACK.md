@@ -12,7 +12,7 @@
 | JaCoCo | Line coverage of the library; the gate reads its CSV report. |
 | Semgrep CE + OSV-Scanner | The factory's own rules; OSV advisories over Maven's resolved artifacts and over `pom.xml`. |
 | gitleaks | Secret scanning locally and in CI. |
-| GitHub Actions + Dependabot | Thin CI wrapper over the local gates; weekly dependency updates. |
+| GitHub Actions | Thin CI wrapper over the local gates. |
 
 ## Discarded
 
